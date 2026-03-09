@@ -1,0 +1,145 @@
+.header-wrapper {
+    max-width: 1260px;
+    margin: 0 auto;
+    padding-right: 10px;
+}
+.header_top-line {
+    background: #393745;
+}
+.header_bottom-line {
+    background: #e8eeee;
+}
+.top-green {
+    background: #34b233;
+    width: 200px;
+    height: 48px;
+}
+.header_top-line > div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.top-right {
+    margin-left: auto;
+}
+.header_top-line a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+.top-right a:not(:last-child) {
+    display: inline-block;
+    padding: 0 10px;
+    border-right: 1px #ffffff41 solid;
+}
+a.top-btn {
+    display: inline-block;
+    margin-left: 10px;
+    background: #fff;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    color: #000;
+    font-weight: 600;
+    padding: 3px 5px;
+}
+.header_bottom-line > div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 152px;
+}
+.header-logo {
+    display: flex;
+    width: 200px;
+    background: #34b233;
+    height: 100%;
+    flex: 0 0 auto;
+    align-items:flex-end;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+.header-logo a {
+    color: #fff;
+}
+.bottom-line1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bottom-line1 img {
+    width: 160px;
+}
+.bottom-right {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 0 15px;
+}
+.bottom-line1 .date-now {
+    color: #393745;
+    font-size: 13px;
+}
+.bottom-line2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav {
+    display: flex;
+    gap: 28px;
+}
+nav a {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+@media screen and (max-width: 860px) {
+    .header_bottom-line > div{
+        height: 110px;
+        gap: 10px;
+    }
+    .header_top-line > div {
+        gap: 10px;
+    }
+    .bottom-right {
+        padding-top: 15px;
+    }
+    .top-right {
+        display: none;
+    }
+    nav a:nth-child(2n) {
+        display: none;
+    }
+    .top-green,
+    .header-logo {
+        width: 120px;
+    }
+    .logo svg {
+        width: 100px;
+    }
+}
+@media screen and (max-width: 500px) {
+    nav a:nth-child(3n) {
+        display: none;
+    }
+}
+@media screen and (max-width: 450px) {
+    .bottom-line1 a {
+        display: none;
+    }
+    nav a:not(:first-child) {
+        display: none;
+    }
+    .header_bottom-line > div{
+        height: 90px;
+    }
+}

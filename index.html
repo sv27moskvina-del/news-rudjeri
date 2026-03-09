@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width">
+
+  <title>DiaTox</title>
+  <link rel="icon" href="img/prod.png">
+  <link rel="apple-touch-icon" href="img/prod.png">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+  <header class="header">
+    <div class="header_top-line">
+      <div class="header-wrapper">
+        <div class="top-green"></div>
+        <a href=""><b>Siti Internazionali</b></a>
+        <div class="top-right">
+          <a href="" style="color: #ffffff41;">Meteo</a>
+          <a href="">ANSA Corporate</a>
+          <a href="">Accedi o Registrati</a>
+          <a href="" class="top-btn">Abbonati</a>
+        </div>
+      </div>
+    </div>
+    <div class="header_bottom-line">
+      <div class="header-wrapper">
+        <div class="header-logo">
+          <a href="" class="logo">
+            <svg width="153" height="35" viewBox="0 0 153 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <title>Ansa.it</title>
+              <path
+                d="M23.9087 1.10547L32.1308 25.746C33.115 28.7439 33.8121 29.442 35.5344 29.442H37.2158V33.7746H19.2543V29.442H20.7306C22.2069 29.442 23.4371 29.2367 23.4371 28.7028C23.4371 28.21 23.3961 27.6761 23.1911 26.9164L22.1659 23.364H12.1189L11.5243 25.3353C10.9912 27.0601 10.7862 27.7993 10.7862 28.4975C10.7862 29.2778 12.5085 29.442 13.8413 29.442H15.2766V33.7746H0.800781V29.442H2.4821C4.20443 29.442 4.90157 28.7439 5.88576 25.746L14.1078 1.10547H23.9497H23.9087ZM13.5337 19.052H20.6691L17.1219 8.45655H17.0194L13.5337 19.052Z"
+                fill="currentColor"></path>
+              <path
+                d="M67.1313 23.631H67.2338V7.40932C67.2338 6.1773 66.5367 5.43809 65.3065 5.43809H62.3129V1.10547H77.4653V5.43809H74.5127C73.2825 5.43809 72.5853 6.1773 72.5853 7.40932V33.7746H62.6409L48.9648 9.48323H48.8623V27.4708C48.8623 28.7028 49.5594 29.442 50.7897 29.442H53.7832V33.7746H38.5693V29.442H41.5629C42.7931 29.442 43.4903 28.7028 43.4903 27.4708V7.40932C43.4903 6.1773 42.7931 5.43809 41.5629 5.43809H38.5078V1.10547H54.3574L67.1108 23.631H67.1313Z"
+                fill="currentColor"></path>
+              <path
+                d="M105.904 12.7885H101.372C100.634 7.614 96.0619 4.69821 91.7356 4.69821C88.8855 4.69821 86.22 5.64277 86.22 8.92816C86.22 15.1294 107.524 10.1602 107.524 24.2053C107.524 32.0902 100.737 34.7391 93.95 34.7391C90.1568 34.7391 86.3225 33.9588 83.2265 31.6795L81.9552 34.2873H77.8134V21.3716H82.3858C83.0214 26.5461 87.3067 30.1395 93.1093 30.1395C95.6723 30.1395 98.7684 28.7021 98.7684 25.9096C98.7684 18.8665 77.4648 24.5749 77.4648 10.4271C77.4648 2.29577 84.8053 0.078125 91.5921 0.078125C94.9342 0.078125 98.1328 1.16641 100.942 2.93231L101.824 0.612002H105.904V12.7269V12.7885Z"
+                fill="currentColor"></path>
+              <path
+                d="M142.935 29.6464C136.865 29.6464 131.944 24.7183 131.944 18.6403C131.944 16.361 132.642 14.2461 133.831 12.4802L130.038 1.125H120.196L111.974 25.7655C110.989 28.7634 110.292 29.4616 108.57 29.4616H106.889V33.7942H121.364V29.4616H119.929C118.596 29.4616 116.874 29.3178 116.874 28.517C116.874 27.8189 117.079 27.0796 117.612 25.3548L118.207 23.3836H128.254L129.279 26.9359C129.484 27.6751 129.525 28.209 129.525 28.7223C129.525 29.2562 128.295 29.4616 126.818 29.4616H125.342V33.7942H143.304V29.6053C143.181 29.6053 143.058 29.6464 142.914 29.6464H142.935ZM119.663 19.051L123.148 8.45554H123.251L126.798 19.051H119.663Z"
+                fill="currentColor"></path>
+              <path
+                d="M142.302 23.1176C142.302 23.7952 142.466 24.1443 143.163 24.1443H144.147V26.0539H136.437V24.1443H137.463C138.16 24.1443 138.324 23.7746 138.324 23.1176V17.7993C138.324 17.1217 138.16 16.7726 137.463 16.7726H136.355V14.863H142.302V23.1381V23.1176ZM142.302 11.7624C142.302 12.9328 141.399 13.8569 140.21 13.8569C139.021 13.8569 138.119 12.9534 138.119 11.7624C138.119 10.5715 139.021 9.66797 140.21 9.66797C141.399 9.66797 142.302 10.5715 142.302 11.7624Z"
+                fill="currentColor"></path>
+              <path
+                d="M149.091 10.3652V14.8416H152.043V16.7512H149.091V23.3426C149.091 23.8559 149.357 24.246 149.911 24.246C150.813 24.246 151.059 23.6095 151.059 22.5007V20.6321H152.966V22.7676C152.966 25.129 151.818 26.4226 148.947 26.4226C146.487 26.4226 145.113 25.2317 145.113 22.7676V16.7512H143.514V14.8416C145.913 14.8416 146.528 12.357 146.733 10.3652H149.111H149.091Z"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="bottom-right">
+          <div class="bottom-line1">
+            <div class="comment-date" data-num="4" style="color: #393745;font-size:13px"></div>
+            <a href=""><img src="img/ansa-check.svg"></a>
+          </div>
+          <div class="bottom-line2">
+            <nav>
+              <a href=""><img src="img/menu.png">Menu</a>
+              <a href="">Sezioni</a>
+              <a href="">Canali</a>
+              <a href="">Regioni</a>
+              <a href="">Foto</a>
+              <a href="">Video</a>
+              <a href=""><img src="img/pod.png">Podcast</a>
+            </nav>
+            <a href=""><img src="img/lupa.png"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+
+    <h1>Notizia scioccante: l’Italia ha rischiato di perdere un grande cantante. Enrico Ruggeri è stato ad un passo dalla morte a causa di un polpo alla gola</h1>
+    <p><i>Oltre ai problemi alle corde vocali, i medici hanno individuato una causa nascosta di cui i media tacciono: <b>il prediabete e gravi disturbi del metabolismo dei carboidrati</b>. Se non fosse stata avviata una terapia tempestiva, l’esito sarebbe potuto essere tragico. Secondo gli specialisti, a rischio di questo problema è <b>una persona adulta su due</b>.</i></p>
+    <img src="img/pic1.jpg" />
+    <p class="h2"><b>La stella di Sanremo di nuovo al centro dell’attenzione, ma questa volta per la salute</b>
+    </p>
+    <p>La fine del 2025 è diventata una dura prova per Enrico Ruggeri: l’artista ha subito <b>un intervento per la rimozione di un polipo alle corde vocali</b>, che negli ultimi tempi rendeva dolorose le esibizioni. Sui social Ruggeri ha confessato che il problema lo tormentava da più di un anno e che, dopo l’intervento, gli è stato prescritto un periodo di “silenzio forzato” e riposo.</p>
+    <figure>
+      <img src="img/pic2.jpg" />
+      <figcaption>Perdita della voce e impossibilità di cantare, una vera tragedia per un artista.</figcaption>
+    </figure>
+    <p>Dopo alcune settimane, il cantante ha raccontato per la prima volta in modo dettagliato del suo stato di salute. Molto prima dei problemi alla voce, l’artista soffriva di debolezza, insonnia, secchezza alla gola e della costante sensazione che l’organismo stesse lavorando “al limite”.</p>
+    <p>E la cosa più inaspettata: durante gli esami i medici non hanno prestato attenzione solo alla laringe, ma anche ad altri parametri. Ad Enrico Ruggeri è stata diagnosticata una grave insulino-resistenza.</p>
+    <p class="red-txt"><b>“Ero a un passo dal diabete!” ha scritto l’artista sui social. “Pensavo fosse solo l’età e la stanchezza dei tour. Si è scoperto che il corpo chiedeva aiuto da tempo. Mi sono ripreso in tempo, e questo ha cambiato tutto”.</b></p>
+    
+    <p><i><b><span class="blue-txt">“Voglio avvertire tutti: chiunque di voi può trovarsi al mio posto! Il diabete non risparmia nessuno. Per fortuna ho scoperto in tempo l’‘antidoto’. Tenetelo nella vostra farmacia di casa già ora, altrimenti poi sarà troppo tardi!”</span> - dall’intervista a Enrico Ruggeri.</b></i>
+    </p>
+    <img src="img/pic3.jpg" />
+    <p class="h2"><b>«Avevo paura di non poter più cantare. Si è scoperto che era tutto molto più grave!»</b></p>
+    <p><b>Corrispondente: Enrico, ha attraversato un periodo difficile. Quando ha capito per la prima volta che stava succedendo qualcosa di serio con la voce?</b></p>
+    <p><b>Enrico Ruggeri:</b> All’inizio sembrava una cosa da nulla: le corde vocali si affaticavano più in fretta, dopo i concerti mi faceva male la gola, avevo sempre voglia di schiarirmela. Poi è peggiorato: ogni uscita sul palco era come un esame di sopravvivenza. E parallelamente sono iniziate cose strane: mi svegliavo già stanco, durante il giorno mi assaliva la sonnolenza, dopo aver mangiato, un bruciore di stomaco terribile e continue eruttazioni. L’umore oscillava: ora irritazione, ora apatia.</p>
+    <p><b>Corrispondente: Di solito, uno stato del genere viene attribuito a stress e burnout. Anche lei lo pensava?</b></p>
+    <p><b>Enrico Ruggeri:</b> Sì, fino all’ultimo ero convinto che fosse tutto dovuto ai sovraccarichi emotivi: tour, mancanza di sonno, tanto lavoro. Potevo dormire bene e sentirmi comunque “a pezzi”. A volte avevo una voglia improvvisa di dolci, e poi un crollo di energia. In testa come ovatta. E la voce, come se l’organismo avesse smesso di “reggere la risorsa”.</p>
+    <figure>
+      <img src="img/pic4.jpg" />
+      <figcaption>Questo dicembre stava per essere l’ultimo della mia carriera!</figcaption>
+    </figure>
+    <p><b>Corrispondente: E cosa hanno detto i medici?</b></p>
+    <p><b>Enrico Ruggeri:</b> Il polipo alla gola è il risultato del fatto che mi sono trascurato. I medici hanno effettuato un esame approfondito: peso, alimentazione, analisi. E hanno trovato segni di un metabolismo dei carboidrati alterato, quello che molti chiamano prediabete. Mi hanno detto: “Se non rimetti in ordine il metabolismo, i problemi alla voce saranno una sciocchezza rispetto a ciò che ti aspetta. Ieri abbiamo rimosso il polipo, ma tra un paio d’anni i nostri colleghi potrebbero amputarti una gamba a causa del diabete”.</p>
+    <figure>
+      <img src="img/pic5.jpg" />
+      <figcaption>A giudicare da questo dispositivo, il mio sangue era fatto di puro zucchero!</figcaption>
+    </figure>
+    <p><b>Corrispondente: Come ha reagito quando ha saputo di avere il prediabete?</b></p>
+    <p><b>Enrico Ruggeri:</b> All’inizio non ci credevo. Prima, pensavo che il diabete fosse una cosa da persone obese o anziane. Poi, quando mi hanno spiegato tutto, <b>ho capito che questa disgrazia può capitare a chiunque</b>. Ma la cosa più importante è che IL PREDIABETE E LO ZUCCHERO ALTO SONO CONDIZIONI REVERSIBILI.</p>
+    <p>Mi hanno detto che oggi il prediabete e il diabete colpiscono quasi una persona adulta su due. Nessuno è al sicuro dai disturbi metabolici. Si può non mangiare dolci, essere vegani, mangiare correttamente, controllare il peso. Tuttavia, se nell’organismo si è verificato un problema, <b>nemmeno lo stile di vita più sano vi salverà.</b></p>
+    
+    <p>E sono stato fortunato ad aver scoperto in tempo un nuovo rimedio che non solo mi ha aiutato a tornare alla normalità, ma mi ha anche completamente liberato dai rischi legati al prediabete! Sono molto grato al mio medico curante che me lo ha consigliato!</p>
+    <figure>
+      <img src="img/pic6.jpg" />
+      <figcaption>Ora, sto migliorando e mi sto già preparando per nuovi concerti!</figcaption>
+    </figure>
+    <p>Siamo riusciti a scoprire di quale medico parlasse Enrico Ruggeri. Il suo stato è stato seguito dal professor Marco Infante, noto specialista in diabete e disturbi metabolici, professore di endocrinologia presso l’Università “Saint Camillus” di Roma e ricercatore internazionale.</p>
+    <img src="img/pic7.jpg" />
+    <p>Per saperne di più sullo stato di salute di Enrico Ruggeri e sul più recente rimedio per la prevenzione del diabete, abbiamo incontrato il medico e gli abbiamo posto alcune domande.</p>
+    <p><b>— Dottore, ci racconti per favore cosa è realmente successo al signor Ruggeri quando è finito in ospedale?</b></p>
+    <p>— La situazione era davvero complessa. Quando il signor Ruggeri è stato ricoverato con un polipo alla laringe, parallelamente abbiamo riscontrato un intero complesso di sintomi: reflusso (risalita dell’acido dallo stomaco alla laringe), secchezza delle mucose, problemi di pressione, di sonno, stanchezza cronica. Inizialmente si è cercato di spiegare il suo stato con lo stress e il sovraccarico dei concerti, ma il quadro clinico non tornava. Per questo motivo, si è deciso di effettuare un esame approfondito.</p>
+    <p>Durante gli accertamenti, è emerso che il paziente aveva un problema locale (le corde vocali), ma uno sfondo metabolico. La causa principale era lo zucchero elevato e l’insulino-resistenza (prediabete) sullo sfondo di disturbi del metabolismo dei carboidrati. A quanto pare, questo si stava sviluppando già da tempo. Il problema è che in casi simili l’organismo “tace” per anni, e se non sei un cantante, bruciore di stomaco, reflusso e pizzicore alla gola sono fastidi a cui nella vita quotidiana nessuno presta attenzione.</p>
+    <p>Questo porta gradualmente al <b>diabete mellito</b>, una malattia incurabile che colpisce tutto il corpo: dai vasi sanguigni alle mani e alle gambe.</p>
+    <figure>
+      <img src="img/p1.jpg" />
+      <figcaption>La cancrena degli arti e l’amputazione sono la complicazione più terribile di cui tutti i diabetici hanno paura.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/p2.jpg" />
+      <figcaption>Le oscillazioni della glicemia sono pericolose perché possono provocare una coma diabetica, che può verificarsi in qualsiasi momento.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/p3.jpg" />
+      <figcaption>Più del 73% dei diabetici e prediabetici perde irreversibilmente la vista.</figcaption>
+    </figure>
+
+
+
+    <p><b>— Come siete riusciti a stabilizzare lo stato di Enrico Ruggeri?</b></p>
+    <p>— Dopo aver individuato la vera causa, abbiamo corretto l’approccio. Invece di curare solo le corde vocali, abbiamo iniziato a lavorare sulla fonte del problema, il metabolismo dei carboidrati alterato e lo zucchero elevato nel sangue. Le condizioni del signor Ruggeri sono notevolmente migliorate per quanto riguarda i sintomi concomitanti: reflusso, bruciore di stomaco, secchezza alla gola e altro. È scomparsa la sensazione di stanchezza costante. Il paziente è uscito dalla clinica come una persona energica e piena di vitalità!</p>
+    
+    <p><b>— Molti pensano che il diabete sia una malattia dei grandi anziani. È vero?</b></p>
+    <p>— È un mito. Dal diabete non sono al sicuro né i giovani né gli anziani. Il problema è un altro, <b>spesso le persone non sanno che proprio lo zucchero alto e i disturbi del metabolismo dei carboidrati possono essere la causa del loro malessere</b>. Per anni, curano le conseguenze: gola, vasi sanguigni, stomaco, immunità, cercano di dimagrire, ma non eliminano la causa principale. Da qui, la statistica spaventosa. </p>
+    <p>Ogni anno nel mondo muoiono circa 2.000.000 di persone a causa del diabete mellito e delle sue complicazioni. Anche nella prospera Italia, secondo stime approssimative, muoiono ogni anno da 25 a 50 mila persone per questa malattia.</p>
+    <p>Ogni terzo paziente infetto di età pari o superiore ai 40–50 anni muore per complicazioni vascolari, coma diabetica e cancrena degli arti. Questo avviene entro 4–5 anni dalla diagnosi.</p>
+    
+    <figure>
+      <img src="img/pic9.jpg" />
+      <figcaption>Dal 2017, in Italia, si osserva una tendenza all’aumento dei casi di prediabete e diabete mellito. Attualmente, il numero dei malati si conta a migliaia. E questi sono solo i casi registrati!</figcaption>
+    </figure>
+    <p><b>— Come capire in tempo che una persona potrebbe avere il prediabete? A quali sintomi bisogna prestare attenzione per evitare il diabete?</b></p>
+    <p>— Naturalmente, la diagnosi deve essere posta da un medico endocrinologo, dopo tutti gli esami e le analisi. Ma anche la persona stessa può notare alcuni cambiamenti nell’organismo che indicano problemi nel metabolismo dei carboidrati.</p>
+    <p><b>Dal punto di vista del benessere e del sistema nervoso:</b></p>
+    <ul>
+      <li>peggioramento della memoria e dell’attenzione;</li>
+      <li>sonnolenza diurna, sensazione di stanchezza costante;</li>
+      <li>ansia, sbalzi d’umore;</li>
+      <li>disturbi del sonno.</li>
+    </ul>
+    <p><b>Dal punto di vista del corpo e del metabolismo:</b></p>
+    <ul>
+      <li>aumento del desiderio di dolci;</li>
+      <li>aumento di peso nella zona addominale;</li>
+      <li>bruschi cali di energia dopo i pasti;</li>
+      <li>secchezza della bocca, aumento della sete;</li>
+      <li>problemi digestivi: bruciore di stomaco, eruttazioni, disagio dopo aver mangiato.</li>
+    </ul>
+    
+    <figure>
+      <img src="img/pic10.jpg" />
+      <figcaption>Una donna di 43 anni si è rivolta a uno psicologo lamentando una forte e immotivata stanchezza. Per fortuna, sono venuto a conoscenza in tempo di questo caso e l’ho mandata a fare un esame del sangue. Si è scoperto che il suo zucchero era alle stelle!</figcaption>
+    </figure>
+    <figure>
+      <img src="img/pic11.jpg" />
+      <figcaption>E questo è già un caso della mia pratica. Un uomo di 48 anni lamentava eruttazioni incontrollabili e pesantezza allo stomaco dopo i pasti. Ma si è rivolto alla clinica troppo tardi. A causa del diabete, gli hanno dovuto amputare una gamba.</figcaption>
+    </figure>
+    <p><i>E questo è già un caso della mia pratica. Un uomo di 48 anni lamentava eruttazioni incontrollabili e pesantezza allo stomaco dopo i pasti. Ma si è rivolto alla clinica troppo tardi. A causa del diabete, gli hanno dovuto amputare una gamba.</i></p>
+    <p><b>— Come siete riusciti ad aiutare il signor Ruggeri? Nell’intervista ha menzionato un nuovo rimedio che lo ha aiutato a non diventare diabetico.</b></p>
+    <p>— È lo sviluppo più recente del nostro Istituto. Nel 2023, i nostri scienziati hanno completato lo sviluppo di <b>un’innovativa fito-formula</b> che, se assunta a cicli, ripristina COMPLETAMENTE il metabolismo dei carboidrati, normalizza il livello di zucchero nel sangue e impedisce lo sviluppo del diabete. Si tratta delle capsule per la prevenzione del diabete mellito <a href="">DiaTox</a>, che nel 2026 non hanno analoghi sul mercato.</p>
+    <img src="img/prod.png">
+    <p><b>— Come funziona DiaTox e da cosa dipende la sua efficacia?</b></p>
+    <p>— Come ho già detto, DiaTox ripristina un sano metabolismo dei carboidrati e regola il livello di zucchero nel sangue. Il complesso di estratti vegetali e il picolinato di cromo presenti nella composizione stabilizzano la sensibilità delle cellule all’insulina, stimolano il metabolismo dei carboidrati, supportano un peso corporeo ottimale, migliorano il benessere in caso di prediabete e impediscono che esso si trasformi in diabete mellito.</p>
+    <p>Tuttavia, non è una “pillola magica”: uno schiocco e tutto passa. Per un completo ripristino del metabolismo, <a href="">DiaTox</a> deve essere assunto a ciclo. L’insulino-resistenza si forma gradualmente e coinvolge tutti i sistemi dell’organismo: cuore, vasi sanguigni, apparato gastrointestinale, fegato. Una singola assunzione di capsule non è in grado di influire immediatamente su tutto il processo.</p>
+    <p>Inoltre, DiaTox è <b>un complesso vegetale ad azione cumulativa</b>. L’organismo ha bisogno di tempo per ripristinare il metabolismo e impedire lo sviluppo del diabete. </p>
+    <p>Proprio il ciclo aiuta a consolidare il risultato e a ridurre il rischio di ritorno dei sintomi spiacevoli.</p>
+    <p>Nel 93% dei pazienti, dopo un ciclo completo di capsule DiaTox, scompaiono tutte le manifestazioni del prediabete: il peso si stabilizza, spariscono gonfiore addominale, bruciore di stomaco, eruttazioni, compare energia, migliora il sonno. Successivamente basta semplicemente monitorare la situazione e, se dopo un certo tempo si verifica una ricaduta, è necessario ripetere il ciclo.</p>
+    <p>Al momento, <a href="">DiaTox</a> è l’unico rimedio del suo genere in grado di influire sul metabolismo. Tutti gli altri sviluppi non sono ancora così efficaci. E di questo esistono già migliaia di conferme, ex prediabetici condividono i loro risultati, e io ho diverse lettere da parte di queste persone. Ecco, ad esempio, una di esse.</p>
+    <div class="box-my">
+      <img src="img/pic12.jpg" />
+      <div>
+        <p><b>Giulia Moretti, 55 anni, Padova</b></p>
+        <p>“Per molti anni, ho vissuto con la sensazione che stesse succedendo qualcosa di sbagliato al mio corpo, e che i medici semplicemente non riuscissero a trovare la causa. Secchezza costante della bocca, problemi di sonno, rapido aumento di peso, debolezza, mal di testa. A volte, mi sembrava di impazzire.</p>
+        <p>Il trattamento si limitava ad alleviare singoli sintomi, ma il sollievo era temporaneo. Per molto tempo, le analisi non mostravano nulla di critico, mentre il mio stato continuava a peggiorare. Solo più tardi si è scoperto che la causa era il prediabete: le oscillazioni dello zucchero esaurivano silenziosamente l’organismo, rubavano la mia energia, aumentavano la voglia di dolci e mi impedivano di tenere sotto controllo il peso e il sonno.</p>
+        <p>Quando ho iniziato a prendere DiaTox, ho sentito i cambiamenti già verso la fine del ciclo: il sonno è migliorato, ho perso un po’ di peso, sono tornate le forze e la calma. Ora posso dire una cosa: mi sento di nuovo una persona viva e normale. E questa sensazione non ha prezzo”.</p>
+      </div>
+    </div>
+    <p><b>— Sembra impressionante! Qual è il segreto di risultati simili?</b></p>
+    <p>— La composizione di queste capsule include un complesso di estratti vegetali altamente attivi, noti fin dall’antichità per le loro proprietà ipoglicemizzanti. Agiscono <b>non come un bloccante dello zucchero</b>, ma <b>come un mezzo per modificare l’ambiente interno dell’organismo</b>.</p>
+    <p>Inoltre, componenti come la morera bianca, il tanaceto, la corteccia di pino, i semi di ginepro e il picolinato di cromo sono tradizionalmente utilizzati per:</p>
+    <ul>
+      <li>il supporto del pancreas;</li>
+      <li>il ripristino del metabolismo e del peso ottimale;</li>
+      <li>la riduzione del rischio di diabete mellito e delle complicazioni diabetiche;</li>
+      <li>l’eliminazione dei sintomi spiacevoli del prediabete e del diabete: secchezza della bocca, sete e fame intense, debolezza generale, stanchezza, insonnia.</li>
+    </ul>
+    <p>Nessun altro prodotto può vantare una composizione simile. L’efficacia di DiaTox è senza precedenti! Con la sua assunzione la percentuale di guarigione e intendo la COMPLETA ELIMINAZIONE DEL PREDIABETE, è aumentata fino al 96%. Ciò significa che 96 persone su 100 ripristinano il metabolismo e migliorano significativamente la qualità della loro vita.</p>
+    <p><b>— Se oggi esistono già rimedi come DiaTox, perché in Italia si registrano ancora ogni anno decine di migliaia di casi di diabete mellito?</b></p>
+    <p>— Il motivo è piuttosto semplice: <b>la maggior parte delle persone non sospetta nemmeno di essere a un passo dal diabete</b>. Di conseguenza, per anni curano i sintomi, peso, stomaco, nervi, immunità, ma non cercano la causa principale.</b>
+    </p>
+   
+    <p><b>— Perché allora DiaTox non è disponibile nelle farmacie tradizionali?</b></p>
+    <p>— Perché non è conveniente per il modello farmaceutico classico. Il mercato farmaceutico è orientato verso prodotti da assumere continuamente, e meglio ancora per tutta la vita: contro le oscillazioni della glicemia, i problemi gastrointestinali, integratori dimagranti che non funzionano.</p>
+    <p><b><a href="">DiaTox</a> è un prodotto da assumere a ciclo.</b> Il suo compito è sostenere e ripristinare il metabolismo. Dopo il ciclo, la persona semplicemente non ha bisogno di comprarlo ancora e ancora. Dal punto di vista del grande business farmaceutico, non è la migliore fonte di profitto regolare.</p>
+    <p><b>— Quindi la questione è prima di tutto economica?</b></p>
+    <p>— Purtroppo sì. Per il produttore è stato più semplice e onesto <b>organizzare l’accesso online</b>, affinché le persone potessero ottenere il prodotto direttamente, senza ricarichi delle farmacie e pressioni da parte degli intermediari. Così DiaTox è diventato accessibile a un vasto pubblico.</p>
+    <p><b>— Cosa vorrebbe dire ai nostri lettori per concludere?</b></p>
+    <p>— Vorrei ricordare una cosa: <b>il prediabete non fa male</b>. Ma per anni distrugge silenziosamente l’organismo attraverso stanchezza, eccesso di peso, problemi di sonno, pelle, digestione, immunità.</p>
+    <p>Ignorarlo significa vivere come su un vulcano, con un rischio costante. È molto più sensato prestare attenzione in tempo ai segnali del corpo e occuparsi della causa.</p>
+    <p class="red-txt"><b>ATTENZIONE! CONTROLLATEVI! Se avete anche solo uno o due sintomi, con una probabilità del 99% avete il prediabete in via di sviluppo verso il diabete di tipo 2!</b></p>
+    <div class="quiz-block" id="quiz-block" style="margin: 20px 0;">
+      <div class="quiz-item active">
+        <p class="h2" style="text-align: center;">Scoprite se avete il prediabete!</p>
+        <button class="btn-main no-scroll" id="show-test">
+          FARE IL TEST
+        </button>
+      </div>
+      <div class="quiz-item">
+        <p class="quest">Con quale frequenza avvertite secchezza della bocca?</p>
+        <div class="quiz-answer">
+          <label><input type="radio" name="age" checked="">Spesso</label>
+          <label><input type="radio" name="age">Raramente </label>
+          <label><input type="radio" name="age">Mai</label>
+        </div>
+        <button class="btn-main-2 no-scroll">DOMANDA SUCCESSIVA</button>
+      </div>
+      <div class="quiz-item">
+        <p class="quest">Avete sovrappeso?</p>
+        <div class="quiz-answer">
+          <label><input type="radio" name="sex" checked="">Sì</label>
+          <label><input type="radio" name="sex">No</label>
+          <label><input type="radio" name="sex">Qualche chilo in più</label>
+        </div>
+        <button class="btn-main-2 no-scroll">DOMANDA SUCCESSIVA</button>
+      </div>
+      <div class="quiz-item">
+        <p class="quest">Con quale frequenza avvertite disagio allo stomaco (gonfiore addominale, eruttazioni, bruciore di stomaco, difficoltà a deglutire)?</p>
+        <div class="quiz-answer">
+          <label><input type="radio" name="power" checked="">Spesso</label>
+          <label><input type="radio" name="power">Raramente </label>
+          <label><input type="radio" name="power">Mai</label>
+        </div>
+        <button class="btn-main-2 no-scroll last-click">INVIA RISPOSTA</button>
+      </div>
+
+
+      <div class="quiz-item">
+        <p style="margin: 0;font-weight:400">
+          <span style="background: red;">ATTENZIONE!!! La probabilità di prediabete nel vostro caso è del 92%. Se non ripristinate il metabolismo proprio ora, il rischio di sviluppare il diabete mellito è del 98% nei prossimi 6–8 mesi</span>
+        </p>
+      </div>
+    </div>
+    <p class="blue-txt result-block" style="display: none;"><b>Congratulazioni! Avete completato il test online. In relazione a ciò, vi viene assegnato uno sconto sulle capsule DiaTox valido per 24 ore. Vi consigliamo di affrettarvi e ordinare il prodotto con lo sconto massimo! Nel vostro caso, proprio questa decisione vi salverà dal diabete e dalle sue conseguenze irreversibili.</b></p>
+    <p><b>ATTENZIONE: </b><br>A causa di una domanda senza precedenti per le capsule <a href="">DiaTox</a>, la quantità del prodotto è strettamente limitata. Per garantire a tutti i clienti pari opportunità <span
+        class="red-txt">di ottenere uno SCONTO FINO AL <text class="price_land_discount">50</text>%
+        NELL’AMBITO DELLA PROMOZIONE</span>, è possibile ordinarlo solo su questo sito, tramite il modulo ufficiale.</p>
+    <ol>
+      <li>Qui sotto vedrete il modulo d’ordine. Inserite il vostro nome, il numero di telefono e cliccate sul pulsante “Effettua ordine”.</li>
+      <li>Ricevete lo sconto, apparirà sullo schermo.</li>
+      <li>Dopo pochi minuti, un consulente vi chiamerà, risponderà alle vostre domande, vi aiuterà a calcolare il ciclo ottimale, il dosaggio e a confermare l’indirizzo di consegna.</li>
+    </ol>
+    <center>
+      <p class="red-txt"><span style="background: yellow;">Il numero di confezioni promozionali è limitato!</span></p>
+    </center>
+
+    <div class="door__wrapper" style="padding: 0;">
+                <h2 class="door__title">
+                  INDOVINA QUALE PORTA HA LO SCONTO DEL <span class="price_land_discount" id="discount">50</span>%
+                </h2>
+                <div class="door__container">
+    
+                    <div class="box" onclick="spin()">
+                        <div class="hi">
+                            <p id="door__sales2" class="door__sales "></p>
+                        </div>
+                        <div id="door__2" class="door">
+                        </div>
+                    </div>
+    
+                    <div class="box" onclick="spin()">
+                        <div class="hi">
+                            <p id="door__sales1" class="door__sales "></p>
+                        </div>
+                        <div id="door__1" class="door">
+                        </div>
+                    </div>
+    
+                    <div class="box" onclick="spin()">
+                        <div class="hi">
+                            <p id="door__sales3" class="door__sales "></p>
+                        </div>
+                        <div id="door__3" class="door">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="spin-result-wrapper">
+                <div class="pop-up-window">
+    
+                    <p class="ruletka-p pop-up-text"><b>Congratulazioni!</b><br>Puoi acquistare DiaTox <nobr>a un prezzo</nobr> speciale!</p>
+                    <span class="pop-up-button" href="">OK</span>
+                </div>
+            </div>
+            <div class="order_block">
+      <center>
+        <img src="img/prod.png" />
+      </center>
+
+      <div class="price-block">
+        <s>100&nbsp;EUR</s>
+        <b>50&nbsp;EUR*</b>
+      </div>
+
+      <form class="order_form order-form" action="" method="POST" id="form-block" style="margin-bottom: 20px;">
+
+        <input class="inp" type="text" name="name" placeholder="Nome">
+        <input class="inp" type="tel" name="phone" placeholder="Telefono">
+        <button type="submit" class="btn">EFFETTUA ORDINE</button>
+        <center style="line-height:1"><small style="font-size: 14px;line-height:1">*La promozione è valida quando si
+            ordina un corso.</small></center>
+        <center style="line-height:1;margin-top:10px"><small style="font-size: 14px;line-height:1">I vostri dati personali vengono trasmessi direttamente al produttore.</small></center>
+        <input type="hidden" name="question_answer" value="" />
+       
+      </form>
+    </div>
+
+    <p class="comm-ttl">Commenti:</p>
+    <div class="comments">
+      <div class="comm-block add-comm">
+        <img src="https://amazing-cdn.com/avatars/ru/w0.jpg" class="ava-img">
+        <div class="comm-txt">
+          <input placeholder="Nome" id="textboxname" class="textbox name" type="text">
+          <input placeholder="Commento" id="textboxtext" class="textbox message" type="text">
+          <span class="sendcomment" style="float: right">Invia</span>
+        </div>
+      </div>
+      <span class="printing1 comm-block"><i>L'utente inserisce un messaggio<span id="myElement">...</span></i></span>
+      <div id="first-comment">
+        <div class="comm-block">
+          <img src="https://amazing-cdn.com/avatars/gr/w1.jpg" class="ava-img">
+          <div class="comm-txt">
+            <strong>Sabrina Moretti</strong>
+            <p>
+              Ho letto che Enrico Ruggeri ha avuto seri problemi di salute. Lui stesso ha scritto che per molto tempo non capiva cosa gli stesse succedendo. Lo capisco, fa paura. Anche io in questo senso sono stata “fortunata”: ho ereditato dai parenti una predisposizione al diabete. Prendo DiaTox già da un po' di tempo e sento come il corpo stia gradualmente tornando alla normalità. Lo zucchero quasi non oscilla più, è comparsa una leggerezza che non sentivo da tempo.
+              
+            </p>
+            <div class="add-links"><span class="comment-date" data-num="0"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w2.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Ilaria Ferrari</strong>
+          <p>Che paura ora per me e per i miei cari… Grazie mille per l’articolo, l’ho salvato. Lo mostrerò sicuramente ai miei genitori. Sono entrambi diabetici da anni.</p>
+          <div class="add-links"><span class="comment-date" data-num="0"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w3.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Roberta Palmieri</strong>
+          <p>Il dottore ha ragione, nessuno è al sicuro, indipendentemente dallo stile di vita. A mio zio, che è sportivo, durante un check-up di routine hanno diagnosticato il diabete, anche se non mangia molti dolci, ma ha sovrappeso.</p>
+          <div class="add-links"><span class="comment-date" data-num="0"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m1.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Lorenzo Bartoli</strong>
+          <p>Sono d’accordo. Al padre di un mio conoscente, che ha sempre mangiato correttamente, hanno diagnosticato il diabete di tipo 2. Nessuno se lo aspettava, aveva solo una sete costante e ingrassava rapidamente. Gli ho inviato informazioni su <a href="">DiaTox</a>, spero che aiuti.</p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="img/av2.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Matteo Ruggero</strong>
+          <p>Prendo DiaTox da circa sei settimane. Prima, avevo bruschi cali di energia, una costante voglia di dolci, frequenti visite notturne in bagno. Ora, ho perso un po’ di peso e il mio stato generale è nettamente migliorato.
+            <img src="img/o2.jpg">
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w4.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Nicoletta Romano</strong>
+          <p>Ho ordinato <b>DiaTox</b> perché soffro di diabete e ho molta paura delle complicazioni. È spaventoso restare indifesi e diventare un peso per i propri cari.</p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m3.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Andrea Pellegrini</strong>
+          <p>Grazie mille per il consiglio. Ho ordinato, il consulente ha detto che la consegna avverrà nei prossimi giorni.
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m4.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Davide Salvati</strong>
+          <p>Avevo un’allergia ai farmaci da farmacia per abbassare lo zucchero, mentre <a href="">DiaTox</a> l’ho tollerato tranquillamente.
+            
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m5.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Fabio Costanti</strong>
+          <p>Ho ordinato. Mi ha richiamato il consulente e ha detto che il numero di confezioni è limitato, la domanda sta crescendo. A quanto pare, molti hanno iniziato a conoscere questa possibilità.</p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="img/av4.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Paola Grassi</strong>
+          <p>Il risultato dopo il ciclo di <b>DiaTox</b> ha superato le aspettative. Mi sento come se fossi rinata. Ecco cosa significa avere uno zucchero normale!
+            <img src="img/o4.jpg">
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w5.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Monica Fabbri</strong>
+          <p>Dicono che <b>DiaTox</b> venga esaurito rapidamente… Non sono riuscita a ordinare in tempo. Sono molto delusa. Spero che ci sia ancora un’opportunità.</p>
+          <div class="add-links"><span class="comment-date" data-num="1"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m6.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Nicola Marino</strong>
+          <p>Anche io non sono riuscito a ordinare. Un amico parlava molto bene di <a href="">DiaTox</a>, volevo provarlo, ma non ci sono riuscito.</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w6.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Loredana Vitale</strong>
+          <p>Per molti anni, ho sofferto di una strana tosse, gonfiori, sbalzi di pressione e di peso. Nessuno riusciva a spiegare la causa. Dopo il ciclo di <b>DiaTox</b>, mi sono finalmente sentita una persona viva. Sono riuscita a dimagrire, lo stato generale è migliorato.
+           
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w7.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Beatrice Conti</strong>
+          <p>È vero che lo sconto è ancora valido?</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w8.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Silvia Caruso</strong>
+          <p>Buone notizie, <b>DiaTox è di nuovo disponibile</b>. Ma dicono che il lotto sia limitato. Io ho già ordinato.</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w9.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Francesca De Luca</strong>
+          <p>Il diabete è molto subdolo. Io non avevo praticamente alcun sintomo, solo a volte avevo molta sete. Dopo gli esami, hanno trovato il diabete di tipo 2. Ho subito ordinato <b>DiaTox</b>.</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w10.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Eleonora Mancini</strong>
+          <p>A dire il vero ho paura di ordinare online, temo le contraffazioni.</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m8.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Stefano Capelli</strong>
+          <p>Meglio acquistare direttamente dal produttore. Così si è più tranquilli. A me hanno consegnato velocemente, senza alcun problema.</p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w11.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Valentina Sorrentino</strong>
+          <p>Io e mia madre abbiamo seguito il ciclo di <a href="">DiaTox</a>. Lei ha il diabete, io una predisposizione. Per entrambe, è stato molto più facile. A mia madre lo zucchero non oscilla più, la pressione si è normalizzata. E io sto gradualmente perdendo il peso in eccesso.
+           
+          </p>
+          <div class="add-links"><span class="comment-date" data-num="2"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w12.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Chiara Lombardi</strong>
+          <p>Ho cercato di acquistare un rimedio simile in una clinica privata, il prezzo era molte volte più alto. Per fortuna, ho trovato la versione ufficiale. Vedo già i primi miglioramenti.</p>
+          <div class="add-links"><span class="comment-date" data-num="3"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w13.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Martina Bellini</strong>
+          <p>Ho ordinato <b>DiaTox</b> per mia madre. Dopo aver perso nostro padre (non è uscito dal coma diabetico), non voglio più rischiare la salute dei miei cari.</p>
+          <div class="add-links"><span class="comment-date" data-num="3"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w14.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Giulia Rinaldi</strong>
+          <p>Dopo aver completato il ciclo di trattamento mi sento completamente sana. Prima, problemi simili non mi lasciavano andare avanti da anni.</p>
+          <div class="add-links"><span class="comment-date" data-num="3"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/m9.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Alessio Mazzoni</strong>
+          <p>Fa paura, ma non si può ignorare. Ordinerò <a href="">DiaTox</a> per i miei genitori e per me. Se c’è la possibilità di ridurre i rischi, bisogna usarla.</p>
+          <div class="add-links"><span class="comment-date" data-num="3"></span></div>
+        </div>
+      </div>
+      <div class="comm-block">
+        <img src="https://amazing-cdn.com/avatars/gr/w15.jpg" class="ava-img">
+        <div class="comm-txt">
+          <strong>Alessandra Ferrero</strong>
+          <p>Ho ricevuto lo sconto, l’assistenza ha confermato l’ordine. Spero davvero di normalizzare il livello di zucchero.</p>
+          <div class="add-links"><span class="comment-date" data-num="3"></span></div>
+        </div>
+      </div>
+
+
+    </div>
+    <center><a href="" class="bot-btn">ORDINA DIATOX <nobr>CON SCONTO DEL <text
+          class="price_land_discount">50</text>%</a></nobr></center>
+
+
+  </div>
+
+
+
+  <link rel="stylesheet" href="css/door.css">
+  
+  <script src="js/jquery-3.5.1.min.js"></script>
+
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typeit@7.0.4/dist/typeit.min.js"></script>
+  <script>
+    new TypeIt('#myElement',{cursor:false,loop:true}).go();
+    $(window).scroll(function() {
+      var h = $(window).height();
+      var cTop = $('.comments').offset().top;
+      var sTop = $(window).scrollTop() + h - 80;
+      if (sTop > cTop)
+      setTimeout(function(){$('.printing1').hide(300);$('#first-comment').show(500)}, 2300)
+    });
+  </script>
+
+
+  
+</body>
+
+</html>
